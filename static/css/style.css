@@ -1,0 +1,212 @@
+/* Simple Scorekeeper Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #222;
+    color: #fff;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    font-size: 3rem;
+    color: #4CAF50;
+    margin-bottom: 30px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #4CAF50;
+}
+
+/* Question Display */
+.question-display {
+    background: #333;
+    border: 3px solid #4CAF50;
+    border-radius: 8px;
+    padding: 30px;
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 20px;
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Scores */
+.scores-display {
+    background: #333;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.no-players {
+    text-align: center;
+    color: #888;
+    font-size: 1.2rem;
+}
+
+.score-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #555;
+    font-size: 1.3rem;
+}
+
+.score-item:last-child {
+    border-bottom: none;
+}
+
+.score-name {
+    color: #4CAF50;
+    font-weight: bold;
+    flex: 1;
+}
+
+.score-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.score-value {
+    font-size: 1.5rem;
+    font-weight: bold;
+    min-width: 40px;
+    text-align: center;
+}
+
+.score-btn {
+    padding: 5px 10px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    min-width: 35px;
+}
+
+.score-btn.plus {
+    background: #4CAF50;
+    color: white;
+}
+
+.score-btn.minus {
+    background: #ff9800;
+    color: white;
+}
+
+.score-btn.remove {
+    background: #f44336;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.score-btn:hover {
+    opacity: 0.8;
+}
+
+/* Player Controls */
+.player-controls {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.player-controls input {
+    flex: 1;
+}
+
+/* Buttons */
+button {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+button.danger {
+    background: #f44336;
+}
+
+button.danger:hover {
+    background: #da190b;
+}
+
+/* Form Elements */
+input, textarea {
+    background: #333;
+    color: #fff;
+    border: 2px solid #555;
+    border-radius: 4px;
+    padding: 12px;
+    font-size: 1rem;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #4CAF50;
+}
+
+textarea {
+    height: 80px;
+    resize: vertical;
+}
+
+/* Sections */
+.question-section, .scores-section, .controls-section {
+    margin-bottom: 30px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2rem;
+    }
+    
+    .question-display {
+        font-size: 1.5rem;
+        padding: 20px;
+    }
+    
+    .score-item {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+    
+    .score-controls {
+        align-self: stretch;
+        justify-content: space-between;
+    }
+    
+    .player-controls {
+        flex-direction: column;
+    }
+}

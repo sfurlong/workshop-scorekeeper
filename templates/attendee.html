@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop Gameshow - Attendee</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container attendee-container">
+        <header>
+            <h1>Workshop Gameshow</h1>
+        </header>
+        
+        <main>
+            <section class="join-section" id="join-section">
+                <h2>Join the Game</h2>
+                <input type="text" id="attendee-name" placeholder="Enter your name">
+                <button id="join-btn">Join Game</button>
+            </section>
+            
+            <section class="game-section" id="game-section" style="display: none;">
+                <div class="current-question">
+                    <h2>Current Question</h2>
+                    <div id="question-display" class="question-display">
+                        Waiting for question...
+                    </div>
+                </div>
+                
+                <div class="buzzer-container">
+                    <button id="buzzer-btn" class="buzzer-button" disabled>
+                        BUZZ IN
+                    </button>
+                    <div id="buzzer-feedback" class="buzzer-feedback"></div>
+                </div>
+                
+                <div class="attendee-info">
+                    <h3>Your Score: <span id="my-score">0</span></h3>
+                    <p>Name: <span id="my-name"></span></p>
+                </div>
+                
+                <div class="all-scores">
+                    <h3>All Scores</h3>
+                    <div id="scores-display" class="scores-display">
+                        No scores yet
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+    <script src="{{ url_for('static', filename='js/gameshow.js') }}"></script>
+</body>
+</html>

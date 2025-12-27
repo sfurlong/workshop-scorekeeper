@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop Scorekeeper</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Workshop Scorekeeper</h1>
+        
+        <div class="question-section">
+            <div id="question-display" class="question-display">
+                No question set
+            </div>
+            <textarea id="question-input" placeholder="Type question here..."></textarea>
+            <button id="set-question-btn">Set Question</button>
+        </div>
+        
+        <div class="scores-section">
+            <h2>Scores</h2>
+            <div id="scores-display" class="scores-display">
+                No players yet
+            </div>
+            
+            <div class="player-controls">
+                <input type="text" id="player-name" placeholder="Player name">
+                <button id="add-player-btn">Add Player</button>
+            </div>
+        </div>
+        
+        <div class="controls-section">
+            <button id="reset-game-btn" class="danger">Reset Game</button>
+        </div>
+    </div>
+    
+    <script src="{{ url_for('static', filename='js/scorekeeper.js') }}"></script>
+</body>
+</html>
